@@ -7,6 +7,8 @@ This repository contains my Complete GitHub Portfolio mini project. It showcases
 
 **Name:** Shaik Nagurbaba
 
+**Roll Num:** 26001024
+
 **Branch:** CSE – Artificial Intelligence and Machine Learning
 
 **Skills:** Python, HTML, CSS
