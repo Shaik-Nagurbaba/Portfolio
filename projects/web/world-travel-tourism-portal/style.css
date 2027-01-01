@@ -1,0 +1,35 @@
+body {
+    background-image: url("https://getopenwall.com/openwall-original-fuji-sakura-pagoda-sunrise.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.portal-title {
+    color: red;
+}
+
+h2 {
+    color: red;
+    text-align: center;
+}
+
+table {
+    text-align: center;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: rgb(9, 9, 203);
+    color: white;
+}
+
+tr {
+    background-color: white;
+}
+
+p {
+    color: rgb(255, 0, 187);
+    text-align: center;
+}
