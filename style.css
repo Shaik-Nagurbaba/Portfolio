@@ -1,0 +1,49 @@
+body {
+    background-image: url("https://img.magnific.com/premium-vector/glitter-pink-leafy-frame_53876-116089.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+p {
+    color: brown;
+}
+
+a {
+    color: green;
+}
+
+abbr {
+    color: darkblue;
+}
+
+ul {
+    color: purple;
+}
+
+ol {
+    color: blueviolet;
+}
+
+.page-title {
+    text-align: center;
+    color: red;
+}
+
+.portfolio-image {
+    border: 2px solid black;
+}
+
+.thank-you-heading {
+    color: black;
+}
+
+.thank-you-message {
+    text-align: center;
+    color: red;
+}
