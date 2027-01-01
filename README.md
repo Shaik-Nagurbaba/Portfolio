@@ -22,4 +22,4 @@ This repository contains my Complete GitHub Portfolio mini project. It showcases
 - World Travel & Tourism Portal
 
 ### 3. AI-Assisted Project
-- Study Buddy Planner
+- ai shopping assistant
